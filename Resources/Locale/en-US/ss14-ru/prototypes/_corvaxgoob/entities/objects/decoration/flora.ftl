@@ -3,3 +3,7 @@ ent-NewYearTree0 = big tree
 ent-NewYearTree1 = new year tree
     .desc = Have you been a good boy?
     .suffix = PresentsGiver
+ent-ShineTree = shine tree
+    .desc = Just like cotton candy.
+ent-ShineTreeLarge = large shine tree
+    .desc = Just like cotton candy.

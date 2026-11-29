@@ -28,6 +28,18 @@
   cost: 2
   biome: Lava
 
+- type: salvageBiomeMod #CorvaxGoob
+  id: Shadow
+  desc: salvage-biome-mod-shadow
+  cost: 3
+  biome: Shadow
+
+- type: salvageBiomeMod #CorvaxGoob
+  id: Shine
+  desc: salvage-biome-mod-shine
+  cost: 3
+  biome: Shine
+
 #- type: salvageBiomeMod
 #  id: Space
 #  cost: 1
@@ -262,3 +274,17 @@
   proto: Haunted
   biomes:
     - Caves
+
+- type: salvageDungeonMod #CorvaxGoob
+  id: ShadowForgottenBridge
+  desc: salvage-dungeon-mod-forgotten-bridge
+  proto: ShadowForgottenBridge
+  biomes:
+    - Shadow
+
+- type: salvageDungeonMod #CorvaxGoob
+  id: ShineHappyHospital
+  desc: salvage-dungeon-mod-happy-hospital
+  proto: ShineHappyHospital
+  biomes:
+    - Shine

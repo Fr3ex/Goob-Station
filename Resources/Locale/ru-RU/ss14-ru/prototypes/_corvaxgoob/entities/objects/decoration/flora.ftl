@@ -3,3 +3,7 @@ ent-NewYearTree0 = большая ель
 ent-NewYearTree1 = новогодняя ёлка
     .desc = Ты был хорошим мальчиком?
     .suffix = Даёт подарки
+ent-ShineTree = святое дерево
+    .desc = Прям как сахарная вата.
+ent-ShineTreeLarge = большое святое дерево
+    .desc = Прям как сахарная вата.

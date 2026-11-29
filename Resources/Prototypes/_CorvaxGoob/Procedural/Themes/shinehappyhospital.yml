@@ -1,0 +1,323 @@
+# Rooms
+# Large
+# - 17x5
+- type: dungeonRoom
+  id: ShineHappyHospital17x5a
+  size: 17,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,0
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital17x5b
+  size: 17,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 18,0
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital17x5c
+  size: 17,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 36,0
+  tags:
+    - ShineHappyHospitalRoom
+
+# - 7x7 
+- type: dungeonRoom
+  id: ShineHappyHospital7x7a
+  size: 7,7
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,12
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x7b
+  size: 7,7
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 8,12
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x7c
+  size: 7,7
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 16,12
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x7d
+  size: 7,7
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 24,12
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x7e
+  size: 7,7
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 32,12
+  tags:
+    - ShineHappyHospitalRoom
+
+# Medium
+# - 11x5
+- type: dungeonRoom
+  id: ShineHappyHospital11x5a
+  size: 11,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,26
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital11x5b
+  size: 11,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 12,26
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital11x5c
+  size: 11,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 24,26
+  tags:
+    - ShineHappyHospitalRoom
+
+# Small
+# - 5x5
+- type: dungeonRoom
+  id: ShineHappyHospital5x5a
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,6
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital5x5b
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 6,6
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital5x5c
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 12,6
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital5x5d
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 18,6
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital5x5e
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 24,6
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital5x5f
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 30,6
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital5x5g
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 36,6
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital5x5h
+  size: 5,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 42,6
+  tags:
+    - ShineHappyHospitalRoom
+# - 3x5
+- type: dungeonRoom
+  id: ShineHappyHospital3x5a
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,20
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital3x5b
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 4,20
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital3x5c
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 8,20
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital3x5d
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 12,20
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital3x5e
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 16,20
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital3x5f
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 20,20
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital3x5g
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 24,20
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital3x5h
+  size: 3,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 28,20
+  tags:
+    - ShineHappyHospitalRoom
+
+#7x3
+- type: dungeonRoom
+  id: ShineHappyHospital7x3a
+  size: 7,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,32
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x3b
+  size: 7,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 8,32
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x3c
+  size: 7,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 16,32
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x3d
+  size: 7,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 24,32
+  tags:
+    - ShineHappyHospitalRoom
+
+#7x5
+- type: dungeonRoom
+  id: ShineHappyHospital7x5a
+  size: 7,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,36
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x5b
+  size: 7,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 8,36
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital7x5c
+  size: 7,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 16,36
+  tags:
+    - ShineHappyHospitalRoom
+  
+- type: dungeonRoom
+  id: ShineHappyHospital7x5d
+  size: 7,5
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 24,36
+  tags:
+    - ShineHappyHospitalRoom
+
+#11x3
+- type: dungeonRoom
+  id: ShineHappyHospital11x3a
+  size: 11,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,42
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital11x3b
+  size: 11,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 12,42
+  tags:
+    - ShineHappyHospitalRoom
+
+#13x3
+- type: dungeonRoom
+  id: ShineHappyHospital13x3a
+  size: 13,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 0,46
+  tags:
+    - ShineHappyHospitalRoom
+
+- type: dungeonRoom
+  id: ShineHappyHospital13x3b
+  size: 13,3
+  atlas: /Maps/_CorvaxGoob/Dungeon/shinehappyhospital.yml
+  offset: 14,46
+  tags:
+    - ShineHappyHospitalRoom

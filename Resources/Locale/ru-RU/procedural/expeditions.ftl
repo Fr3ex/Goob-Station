@@ -44,6 +44,8 @@ salvage-biome-mod-caves = Пещеры
 salvage-biome-mod-grasslands = Луга
 salvage-biome-mod-snow = Снега
 salvage-biome-mod-lava = Лава
+salvage-biome-mod-shadow = Тень
+salvage-biome-mod-shine = Сияние
 # Salvage mods
 salvage-light-mod-daylight = День
 salvage-light-mod-evening = Вечер
@@ -65,3 +67,5 @@ salvage-dungeon-mod-snowy-labs = Снежная лаборатория
 salvage-dungeon-mod-experiment = Эксперимент
 salvage-dungeon-mod-haunted = Призраки
 salvage-dungeon-mod-mineshaft = Шахта
+salvage-dungeon-mod-forgotten-bridge = Забытый мост
+salvage-dungeon-mod-happy-hospital = Веселая больница

@@ -9,6 +9,7 @@
     WallRockChromite: WallRockChromiteTin
     WallRockSand: WallRockSandTin
     WallRockSnow: WallRockSnowTin
+    WallRockShine: WallRockShineTin #CorvaxGoob
   maxCount: 30
   minGroupSize: 8
   maxGroupSize: 20
@@ -22,6 +23,7 @@
     WallRockBasalt: WallRockBasaltQuartz
     WallRockChromite: WallRockChromiteQuartz
     WallRockSnow: WallRockSnowQuartz
+    WallRockShine: WallRockShineQuartz #CorvaxGoob
   maxCount: 30
   minGroupSize: 8
   maxGroupSize: 20
@@ -36,6 +38,7 @@
     WallRockChromite: WallRockChromiteCoal
     WallRockSand: WallRockSandCoal
     WallRockSnow: WallRockSnowCoal
+    WallRockShine: WallRockShineCoal #CorvaxGoob
   maxCount: 30
   minGroupSize: 8
   maxGroupSize: 20
@@ -50,6 +53,7 @@
     WallRockChromite: WallRockChromiteSalt
     WallRockSand: WallRockSandSalt
     WallRockSnow: WallRockSnowSalt
+    WallRockShine: WallRockShineSalt #CorvaxGoob
   maxCount: 30
   minGroupSize: 8
   maxGroupSize: 12
@@ -66,6 +70,7 @@
     WallRockChromite: WallRockChromiteGold
     WallRockSand: WallRockSandGold
     WallRockSnow: WallRockSnowGold
+    WallRockShine: WallRockShineGold #CorvaxGoob
   maxCount: 30
   minGroupSize: 5
   maxGroupSize: 10
@@ -81,6 +86,7 @@
     WallRockChromite: WallRockChromiteSilver
     WallRockSand: WallRockSandSilver
     WallRockSnow: WallRockSnowSilver
+    WallRockShine: WallRockShineSilver #CorvaxGoob
   maxCount: 30
   minGroupSize: 5
   maxGroupSize: 10
@@ -97,6 +103,7 @@
     WallRockChromite: WallRockChromitePlasma
     WallRockSand: WallRockSandPlasma
     WallRockSnow: WallRockSnowPlasma
+    WallRockShine: WallRockShinePlasma #CorvaxGoob
   maxCount: 12
   minGroupSize: 5
   maxGroupSize: 10
@@ -112,6 +119,7 @@
     WallRockChromite: WallRockChromiteUranium
     WallRockSand: WallRockSandUranium
     WallRockSnow: WallRockSnowUranium
+    WallRockShine: WallRockShineUranium #CorvaxGoob
   maxCount: 12
   minGroupSize: 5
   maxGroupSize: 10
@@ -126,6 +134,7 @@
     WallRockChromite: WallRockChromiteDiamond
     WallRockSand: WallRockSandDiamond
     WallRockSnow: WallRockSnowDiamond
+    WallRockShine: WallRockShineDiamond #CorvaxGoob
   maxCount: 6
   minGroupSize: 1
   maxGroupSize: 2
@@ -141,6 +150,7 @@
     WallRockChromite: WallRockChromiteArtifactFragment
     WallRockSand: WallRockSandArtifactFragment
     WallRockSnow: WallRockSnowArtifactFragment
+    WallRockShine: WallRockShineArtifactFragment #CorvaxGoob
   maxCount: 6
   minGroupSize: 1
   maxGroupSize: 2

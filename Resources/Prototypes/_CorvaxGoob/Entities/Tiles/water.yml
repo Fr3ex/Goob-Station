@@ -9,3 +9,31 @@
     drawdepth: BelowFloor
     layers:
       - state: shoreline_azure_water
+
+- type: entity
+  id: FloorShineWaterEntity
+  parent: FloorWaterEntity
+  name: shine water
+  description: It seems to reflect someone who is happy.
+  components:
+  - type: Sprite
+    sprite: _CorvaxGoob/Tiles/Planet/shinewater.rsi
+    drawdepth: BelowFloor
+    layers:
+      - state: shine_water
+  - type: SolutionContainerManager
+    solutions:
+      pool:
+        maxVol: 9999999 #.inf seems to break the whole yaml file, but would definitely be preferable.
+        reagents:
+        - ReagentId: Happiness
+          Quantity: 9999999
+  #CorvaxGoob-errorfix-start ахуенное решение было избежать - обработки, но наплодить столько же ошибок
+  - type: SolutionRegeneration
+    duration: 99999
+    solution: tank
+    generated:
+      reagents:
+      - ReagentId: Happiness
+        Quantity: 100
+  #CorvaxGoob-errorfix-end

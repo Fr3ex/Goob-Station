@@ -42,6 +42,8 @@ salvage-biome-mod-caves = Caves
 salvage-biome-mod-grasslands = Grasslands
 salvage-biome-mod-snow = Snow
 salvage-biome-mod-lava = Lava
+salvage-biome-mod-shadow = Shadow
+salvage-biome-mod-shine = Shine
 
 # Salvage mods
 salvage-light-mod-daylight = Daylight
@@ -67,3 +69,5 @@ salvage-dungeon-mod-snowy-labs = Snowy labs
 salvage-dungeon-mod-experiment = Experiment
 salvage-dungeon-mod-haunted = Haunted
 salvage-dungeon-mod-mineshaft = Mineshaft
+salvage-dungeon-mod-forgotten-bridge = Forgotten Bridge
+salvage-dungeon-mod-happy-hospital = Happy Hospital

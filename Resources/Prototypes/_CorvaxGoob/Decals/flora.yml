@@ -1,0 +1,89 @@
+- type: decal
+  id: ShineBusha1
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_busha1
+
+- type: decal
+  id: ShineBusha2
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_busha2
+
+- type: decal
+  id: ShineBusha3
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_busha3
+
+- type: decal
+  id: ShineBushc1
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_bushc1
+
+- type: decal
+  id: ShineBushc2
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_bushc2
+
+- type: decal
+  id: ShineBushc3
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_bushc3
+
+- type: decal
+  id: ShineBushd1
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_bushd1
+
+- type: decal
+  id: ShineBushd2
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_bushd2
+
+- type: decal
+  id: ShineBushd3
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_bushd3
+
+- type: decal
+  id: ShineBushd4
+  tags: ["shine"]
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: _CorvaxGoob/Decals/shine_brushes.rsi
+    state: shine_bushd4
