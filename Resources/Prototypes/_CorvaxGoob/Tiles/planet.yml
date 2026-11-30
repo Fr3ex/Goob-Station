@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Shine
+- type: tile
+  id: FloorPlanetShine
+  parent: BaseFloorPlanet
+  name: tiles-shine-planet-floor
+  sprite: /Textures/_CorvaxGoob/Tiles/Planet/Shine/shine.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0
+  edgeSpritePriority: 1
+  edgeSprites:
+    SouthEast: /Textures/_CorvaxGoob/Tiles/Planet/Shine/single_edge.png
+    NorthEast: /Textures/_CorvaxGoob/Tiles/Planet/Shine/single_edge.png
+    NorthWest: /Textures/_CorvaxGoob/Tiles/Planet/Shine/single_edge.png
+    SouthWest: /Textures/_CorvaxGoob/Tiles/Planet/Shine/single_edge.png
+    South: /Textures/_CorvaxGoob/Tiles/Planet/Shine/double_edge.png
+    East: /Textures/_CorvaxGoob/Tiles/Planet/Shine/double_edge.png
+    North: /Textures/_CorvaxGoob/Tiles/Planet/Shine/double_edge.png
+    West: /Textures/_CorvaxGoob/Tiles/Planet/Shine/double_edge.png
+  baseTurf: FloorPlanetDirt
+  footstepSounds:
+    collection: FootstepGrass
+
+- type: tile
+  id: FloorPlanetShineDirt
+  parent: BaseFloorPlanet
+  name: tiles-shinedirt-planet-floor
+  sprite: /Textures/_CorvaxGoob/Tiles/Planet/shinedirt.rsi/shinedirt.png
+  variants: 4
+  placementVariants:
+  - 1.0
+  - 1.0
+  - 1.0
+  - 1.0

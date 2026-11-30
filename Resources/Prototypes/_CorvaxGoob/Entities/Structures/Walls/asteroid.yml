@@ -1,0 +1,277 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+- type: entity
+  id: WallRockShine
+  description: It looks like a pearl.
+  name: shine rock
+  parent: WallRock
+  components:
+  - type: Icon
+    sprite: Structures/Walls/rock.rsi
+    state: rock_shine
+  - type: Sprite
+    sprite: Structures/Walls/rock.rsi
+    layers:
+    - state: rock_shine
+    - map: [ "enum.EdgeLayer.South" ]
+      state: rock_shine_south
+    - map: [ "enum.EdgeLayer.East" ]
+      state: rock_shine_east
+    - map: [ "enum.EdgeLayer.North" ]
+      state: rock_shine_north
+    - map: [ "enum.EdgeLayer.West" ]
+      state: rock_shine_west
+
+- type: entity
+  id: WallRockShineCoal
+  parent: WallRockShine
+  suffix: Coal
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreCoal
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_coal
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineGold
+  parent: WallRockShine
+  suffix: Gold
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreGold
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_gold
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineDiamond
+  parent: WallRockShine
+  suffix: Diamond
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreDiamond
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_diamond
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShinePlasma
+  parent: WallRockShine
+  suffix: Plasma
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OrePlasma
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_phoron
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineQuartz
+  parent: WallRockShine
+  suffix: Quartz
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreSpaceQuartz
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_quartz
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineSilver
+  parent: WallRockShine
+  suffix: Silver
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreSilver
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_silver
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineTin
+  parent: WallRockShine
+  suffix: Iron
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreSteel
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_tin
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineUranium
+  parent: WallRockShine
+  suffix: Uranium
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreUranium
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_uranium
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+
+- type: entity
+  id: WallRockShineBananium
+  parent: WallRockShine
+  suffix: Bananium
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreBananium
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_bananium
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineArtifactFragment
+  parent: WallRockShine
+  description: A rock wall. What's that sticking out of it?
+  suffix: Artifact Fragment
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreArtifactFragment
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_artifact_fragment
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change
+
+- type: entity
+  id: WallRockShineSalt
+  parent: WallRockShine
+  suffix: Salt
+  components:
+    - type: OreVein
+      oreChance: 1.0
+      currentOre: OreSalt
+    - type: Sprite
+      layers:
+        - state: rock_shine
+        - map: [ "enum.EdgeLayer.South" ]
+          state: rock_shine_south
+        - map: [ "enum.EdgeLayer.East" ]
+          state: rock_shine_east
+        - map: [ "enum.EdgeLayer.North" ]
+          state: rock_shine_north
+        - map: [ "enum.EdgeLayer.West" ]
+          state: rock_shine_west
+        - state: rock_salt
+          map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+          visible: false # Lavaland Change

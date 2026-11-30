@@ -1,3 +1,12 @@
+# SPDX-FileCopyrightText: 2023 deltanedas <39013340+deltanedas@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2023 deltanedas <@deltanedas:kde.org>
+# SPDX-FileCopyrightText: 2024 chavonadelal <156101927+chavonadelal@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2024 metalgearsloth <31366439+metalgearsloth@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2025 Aiden <28298836+Aidenkrz@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2025 Aiden <aiden@djkraz.com>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 salvage-expedition-type = Mission
 salvage-expedition-window-title = Salvage expeditions
 salvage-expedition-window-difficulty = Difficulty:
@@ -33,6 +42,8 @@ salvage-biome-mod-caves = Caves
 salvage-biome-mod-grasslands = Grasslands
 salvage-biome-mod-snow = Snow
 salvage-biome-mod-lava = Lava
+salvage-biome-mod-shadow = Shadow
+salvage-biome-mod-shine = Shine
 
 # Salvage mods
 salvage-light-mod-daylight = Daylight
@@ -58,3 +69,5 @@ salvage-dungeon-mod-snowy-labs = Snowy labs
 salvage-dungeon-mod-experiment = Experiment
 salvage-dungeon-mod-haunted = Haunted
 salvage-dungeon-mod-mineshaft = Mineshaft
+salvage-dungeon-mod-forgotten-bridge = Forgotten Bridge
+salvage-dungeon-mod-happy-hospital = Happy Hospital

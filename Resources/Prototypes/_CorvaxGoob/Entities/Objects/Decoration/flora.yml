@@ -67,3 +67,49 @@
     receivedPopup: christmas-tree-got-gift
     deniedPopup: christmas-tree-no-gift
     requiredHoliday: FestiveSeason
+
+- type: entity
+  parent: BaseTree
+  id: ShineTree
+  name: shine tree
+  description: Just like cotton candy.
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _CorvaxGoob/Objects/Decoration/Flora/shine_trees.rsi
+    drawdepth: Overdoors
+    offset: 0,0.9
+    layers:
+    - state: tree01
+      map: ["random"]
+  - type: RandomSprite
+    available:
+    - random:
+        tree01: ""
+        tree02: ""
+        tree03: ""
+        tree04: ""
+        tree05: ""
+        tree06: ""
+
+- type: entity
+  parent: BaseTreeLarge
+  id: ShineTreeLarge
+  name: large shine tree
+  description: Just like cotton candy.
+  components:
+  - type: Sprite
+    sprite: _CorvaxGoob/Objects/Decoration/Flora/shine_treeslarge.rsi
+    offset: 0,1.55
+    layers:
+    - state: treelarge01
+      map: ["random"]
+  - type: RandomSprite
+    available:
+    - random:
+        treelarge01: ""
+        treelarge02: ""
+        treelarge03: ""
+        treelarge04: ""
+        treelarge05: ""
+        treelarge06: ""

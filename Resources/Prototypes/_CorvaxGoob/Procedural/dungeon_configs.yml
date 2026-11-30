@@ -1,0 +1,184 @@
+#Shadow
+- type: dungeonConfig
+  id: ShadowForgottenBridge
+  layers:
+  - !type:PrefabDunGen
+    roomWhitelist:
+      tags:
+      - ShadowForgottenBridgeRoom
+    presets:
+    - Bucket
+    - Wow
+    - SpaceShip
+    - Tall
+
+  - !type:CorridorDunGen
+    width: 3
+    tile: FloorPlastic
+
+  - !type:DungeonEntranceDunGen
+    count: 2
+    tile: FloorPlastic
+    contents: ShadowForgottenBridgeEntrance
+
+  - !type:RoomEntranceDunGen
+    tile: FloorPlastic
+    contents: ShadowForgottenBridgeEntrance
+
+  - !type:EntranceFlankDunGen
+    tile: FloorPlastic
+    contents: BaseReinforcedWindow
+
+  - !type:ExternalWindowDunGen
+    tile: FloorPlastic
+    contents: BaseReinforcedWindow
+
+  - !type:WallMountDunGen
+    contents: ScienceLabsWalls
+    tile: FloorPlastic
+
+  - !type:BoundaryWallDunGen
+    wall: WallReinforced
+    cornerWall: WallReinforced
+    tile: FloorPlastic
+
+  - !type:JunctionDunGen
+    width: 1
+    tile: FloorPlastic
+    contents: BaseAirlock
+
+  - !type:JunctionDunGen
+    width: 3
+    tile: FloorPlastic
+    contents: BaseAirlock
+
+  - !type:AutoCablingDunGen
+    entity: CableApcExtension
+
+  - !type:CornerClutterDunGen
+    contents: BaseClutter
+
+  - !type:CorridorDecalSkirtingDunGen
+    cardinalDecals:
+      South: BrickTileWhiteLineS
+      East: BrickTileWhiteLineE
+      North: BrickTileWhiteLineN
+      West: BrickTileWhiteLineW
+    cornerDecals:
+      SouthEast: BrickTileWhiteCornerSe
+      SouthWest: BrickTileWhiteCornerSw
+      NorthEast: BrickTileWhiteCornerNe
+      NorthWest: BrickTileWhiteCornerNw
+    pocketDecals:
+      SouthWest: BrickTileWhiteInnerSw
+      SouthEast: BrickTileWhiteInnerSe
+      NorthWest: BrickTileWhiteInnerNw
+      NorthEast: BrickTileWhiteInnerNe
+
+#Shine
+- type: dungeonConfig
+  id: ShineHappyHospital
+  layers:
+  - !type:PrefabDunGen
+    roomWhitelist:
+      tags:
+      - ShineHappyHospitalRoom
+    presets:
+    - Bucket
+    - Wow
+    - SpaceShip
+    - Tall
+
+  - !type:CorridorDunGen
+    width: 3
+    tile: FloorWhite
+
+  - !type:DungeonEntranceDunGen
+    count: 2
+    tile: FloorWhite
+    contents: ShineHappyHospitalEntrance
+
+  - !type:RoomEntranceDunGen
+    tile: FloorWhite
+    contents: ShineHappyHospitalEntrance
+
+  - !type:EntranceFlankDunGen
+    tile: FloorWhite
+    contents: BaseReinforcedPlasmaWindow
+
+  - !type:ExternalWindowDunGen
+    tile: FloorWhite
+    contents: BaseReinforcedPlasmaWindow
+
+  - !type:WallMountDunGen
+    contents: ScienceLabsWalls
+    tile: FloorWhite
+
+  - !type:BoundaryWallDunGen
+    wall: WallSilver
+    cornerWall: WallSilver
+    tile: FloorWhite
+
+  - !type:JunctionDunGen
+    width: 1
+    tile: FloorWhite
+    contents: BaseAirlock
+
+  - !type:JunctionDunGen
+    width: 3
+    tile: FloorWhite
+    contents: BaseAirlock
+
+  - !type:AutoCablingDunGen
+    entity: CableApcExtension
+
+  - !type:CornerClutterDunGen
+    contents: BaseClutter
+
+  - !type:CorridorDecalSkirtingDunGen
+    cardinalDecals:
+      South: BrickTileWhiteLineS
+      East: BrickTileWhiteLineE
+      North: BrickTileWhiteLineN
+      West: BrickTileWhiteLineW
+    cornerDecals:
+      SouthEast: BrickTileWhiteCornerSe
+      SouthWest: BrickTileWhiteCornerSw
+      NorthEast: BrickTileWhiteCornerNe
+      NorthWest: BrickTileWhiteCornerNw
+    pocketDecals:
+      SouthWest: BrickTileWhiteInnerSw
+      SouthEast: BrickTileWhiteInnerSe
+      NorthWest: BrickTileWhiteInnerNw
+      NorthEast: BrickTileWhiteInnerNe
+
+#Entity tables
+#Shadow
+- type: entityTable
+  id: ShadowForgottenBridgeEntrance
+  table: !type:AllSelector
+    children:
+    - id: CableApcExtension
+    - id: AirlockCommandGlassLocked
+
+- type: entityTable
+  id: BaseReinforcedWindow
+  table: !type:AllSelector
+    children:
+    - id: Grille
+    - id: ReinforcedWindow
+
+#Shine
+- type: entityTable
+  id: ShineHappyHospitalEntrance
+  table: !type:AllSelector
+    children:
+    - id: CableApcExtension
+    - id: AirlockMedicalGlassLocked
+
+- type: entityTable
+  id: BaseReinforcedPlasmaWindow
+  table: !type:AllSelector
+    children:
+    - id: Grille
+    - id: ReinforcedPlasmaWindow

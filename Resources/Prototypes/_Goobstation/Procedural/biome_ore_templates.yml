@@ -23,6 +23,7 @@
     WallRockChromite: WallRockChromiteBananium
     WallRockSand: WallRockSandBananium
     WallRockSnow: WallRockSnowBananium
+    WallRockShine: WallRockShineBananium #CorvaxGoob
   maxCount: 6
   minGroupSize: 1
   maxGroupSize: 2
